@@ -17,3 +17,7 @@ A GTK 3 desktop application for Linux (NetworkManager) to organize OpenVPN and O
 ```bash
 python3 main.py
 ```
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
