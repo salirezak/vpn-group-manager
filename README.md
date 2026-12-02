@@ -21,3 +21,7 @@ python3 main.py
 ## License
 
 This project is licensed under the [GNU General Public License v3.0](LICENSE).
+
+---
+
+*Built with AI assistance.*
